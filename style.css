@@ -1,0 +1,1805 @@
+
+/* =================================
+   QUARRY BRAND COLORS
+================================= */
+
+:root {
+  --charcoal: #242529;
+  --granite: #56565A;
+  --silver: #DCDCDD;
+  --offwhite: #F4F3EF;
+  --bronze: #B3A085;
+  --white: #FFFFFF;
+}
+
+/* GENERAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 30px;
+}
+
+body {
+  background: #151515;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--charcoal);
+  line-height: 1.6;
+}
+
+a {
+  transition: 0.3s ease;
+}
+
+.site-frame {
+  max-width: 1600px;
+  margin: 20px auto;
+  padding: 10px;
+  background: var(--offwhite);
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  min-height: 650px;
+  border-radius: 14px;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(24,25,27,.70),
+      rgba(24,25,27,.28)
+    ),
+    url("images/quarry-hero.jpg")
+    center 55% / cover no-repeat;
+  color: var(--white);
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 6%;
+  gap: 25px;
+  position: relative;
+  z-index: 5;
+}
+
+.brand img {
+  width: 200px;
+  display: block;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navigation a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.navigation a:hover {
+  color: var(--bronze);
+}
+
+.header-button {
+  color: var(--charcoal);
+  background: var(--white);
+  text-decoration: none;
+  padding: 11px 20px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+  max-width: 650px;
+  padding: 115px 10%;
+}
+
+.eyebrow {
+  color: var(--bronze);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.13;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.hero-description {
+  max-width: 490px;
+  color: #F0F0F0;
+  font-size: 15px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.button-primary,
+.button-secondary,
+.button-dark {
+  display: inline-block;
+  text-decoration: none;
+  padding: 13px 24px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.button-primary {
+  background: var(--white);
+  color: var(--charcoal);
+}
+
+.button-secondary {
+  color: var(--white);
+  border: 1px solid var(--white);
+}
+
+.button-primary:hover,
+.button-secondary:hover,
+.button-dark:hover {
+  transform: translateY(-3px);
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 22px;
+  left: 10%;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--white);
+}
+
+/* SERVICES */
+
+.services {
+  padding: 75px 6%;
+  background: var(--charcoal);
+  color: var(--white);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.service-card {
+  padding: 25px 20px;
+  text-align: center;
+  border-right: 1px solid var(--granite);
+}
+
+.service-card:last-child {
+  border-right: none;
+}
+
+.service-icon {
+  display: block;
+  font-size: 35px;
+  color: var(--silver);
+  margin-bottom: 12px;
+}
+
+.service-card h3 {
+  font-size: 15px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--silver);
+  font-size: 13px;
+}
+
+/* ABOUT */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  background: var(--silver);
+}
+
+.about-image img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.about-content {
+  padding: 55px 9%;
+}
+
+.about-content h2 {
+  font-size: 34px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  font-size: 15px;
+}
+
+.button-dark {
+  margin-top: 25px;
+  background: var(--charcoal);
+  color: var(--white);
+  border-radius: 4px;
+}
+
+/* PRODUCTS */
+
+.products {
+  padding: 75px 7%;
+  background: var(--offwhite);
+}
+
+.products .section-heading > p:last-child {
+  color: var(--granite);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  background: var(--white);
+  padding-bottom: 25px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.product-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.product-card h3,
+.product-card p {
+  margin: 15px 20px 0;
+}
+
+/* PROJECTS */
+
+.projects {
+  padding: 75px 7%;
+  text-align: center;
+  background: var(--silver);
+}
+
+.project-image {
+  width: 100%;
+  max-height: 470px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* EQUIPMENT */
+
+.equipment {
+  padding: 75px 7%;
+  background: var(--charcoal);
+  color: var(--white);
+  text-align: center;
+}
+
+.equipment-content {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.equipment img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+/* CONTACT */
+
+.contact {
+  padding: 90px 20px;
+  background: var(--offwhite);
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.contact .button-primary {
+  margin-top: 25px;
+  background: var(--bronze);
+  color: var(--white);
+}
+
+/* FOOTER */
+
+.footer {
+  background: var(--charcoal);
+  color: var(--silver);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer img {
+  width: 170px;
+  margin-bottom: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+  .header {
+    flex-wrap: wrap;
+  }
+
+  .brand img {
+    width: 160px;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: transparent;
+    border: 1px solid var(--white);
+    color: var(--white);
+    padding: 8px 12px;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  .navigation {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    background: var(--charcoal);
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  .navigation.open {
+    display: flex;
+  }
+
+  .hero-content {
+    padding: 100px 7%;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+
+  .site-frame {
+    margin: 0;
+    padding: 5px;
+    border-radius: 0;
+  }
+
+  .hero {
+    min-height: 650px;
+  }
+
+  .header-button {
+    font-size: 10px;
+    padding: 9px 12px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-content {
+    padding: 100px 6%;
+  }
+
+  .service-grid,
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    border-right: none;
+    border-bottom: 1px solid var(--granite);
+  }
+
+  .about-content {
+    padding: 40px 25px;
+  }
+
+  .about-content h2 {
+    font-size: 27px;
+  }
+
+  .contact h2 {
+    font-size: 30px;
+  }
+}
+
+/* ==================================
+   NEW QUARRY HEADER AND HERO DESIGN
+================================== */
+
+/* WEBSITE FRAME */
+
+body {
+  background: #171719;
+}
+
+.site-frame {
+  max-width: 1600px;
+  margin: 18px auto;
+  padding: 10px;
+  background: #F4F3EF;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* HEADER */
+
+.header {
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 4%;
+  background: #DCDCDD;
+  position: relative;
+  z-index: 10;
+}
+
+.brand img {
+  width: 230px;
+  max-height: 65px;
+  object-fit: contain;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navigation a {
+  color: #242529;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.navigation a:hover {
+  color: #A58D6C;
+}
+
+.header-button {
+  background: #242529;
+  color: #FFFFFF;
+  border: 1px solid #B3A085;
+  border-radius: 4px;
+  padding: 12px 18px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* HERO BACKGROUND */
+
+.hero {
+  min-height: 560px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 0 0 12px 12px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(28,29,32,.48),
+      rgba(28,29,32,.68)
+    ),
+    url("images/quarry-hero.jpg")
+    center / cover no-repeat;
+
+  color: #FFFFFF;
+}
+
+/* HERO TWO-COLUMN LAYOUT */
+
+.hero-inner {
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  padding: 65px 5%;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 50px;
+}
+
+/* LARGE QUARRY LOGO */
+
+.hero-brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-brand img {
+  width: 100%;
+  max-width: 430px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 12px rgba(0,0,0,.5));
+}
+
+/* HERO TEXT */
+
+.hero-content {
+  max-width: 650px;
+  padding: 0;
+}
+
+.hero-content .eyebrow {
+  color: #DCDCDD;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero-content h1 {
+  color: #FFFFFF;
+  font-size: clamp(35px, 4vw, 55px);
+  line-height: 1.08;
+  letter-spacing: 1px;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.hero-description {
+  color: #EEEEEE;
+  font-size: 15px;
+  max-width: 480px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.button-primary {
+  background: #B3A085;
+  color: #FFFFFF;
+  border-radius: 4px;
+}
+
+.button-secondary {
+  background: transparent;
+  color: #FFFFFF;
+  border: 1px solid #FFFFFF;
+  border-radius: 4px;
+}
+
+/* SCROLL INDICATOR */
+
+.scroll-indicator {
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+  .header {
+    flex-wrap: wrap;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .hero-brand img {
+    max-width: 260px;
+  }
+
+  .hero-content {
+    margin: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-description {
+    margin: auto;
+  }
+}
+
+@media (max-width: 550px) {
+
+  .site-frame {
+    margin: 0;
+    padding: 5px;
+    border-radius: 0;
+  }
+
+  .brand img {
+    width: 160px;
+  }
+
+  .hero {
+    min-height: 680px;
+  }
+
+  .hero-inner {
+    padding: 55px 20px;
+  }
+
+  .hero-brand img {
+    max-width: 220px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+}
+
+
+/* =================================
+   QUARRY SERVICES SECTION
+================================= */
+
+.services {
+  position: relative;
+  background:
+    linear-gradient(
+      rgba(36,37,41,.97),
+      rgba(36,37,41,.97)
+    ),
+    url("images/quarry-about.jpg")
+    center/cover no-repeat;
+
+  color: #FFFFFF;
+  padding: 90px 6%;
+  border-radius: 10px;
+}
+
+/* SERVICES HEADING */
+
+.services-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.services-heading .eyebrow {
+  color: #B3A085;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.services-heading h2 {
+  color: #FFFFFF;
+  font-size: 38px;
+  letter-spacing: 5px;
+  margin: 12px 0;
+}
+
+.services-intro {
+  color: #DCDCDD;
+  font-size: 14px;
+}
+
+/* SERVICE GRID */
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* SERVICE CARDS */
+
+.service-card {
+  padding: 30px 22px;
+  text-align: center;
+  border-right: 1px solid #56565A;
+  transition: .3s ease;
+}
+
+.service-card:last-child {
+  border-right: none;
+}
+
+.service-card:hover {
+  background: rgba(255,255,255,.04);
+  transform: translateY(-5px);
+}
+
+/* ICONS */
+
+.service-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 25px;
+}
+
+.service-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #B3A085;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* SERVICE TITLES */
+
+.service-card h3 {
+  font-size: 15px;
+  color: #FFFFFF;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  line-height: 1.5;
+}
+
+/* SERVICE DESCRIPTION */
+
+.service-card p {
+  color: #DCDCDD;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+/* SERVICE LINKS */
+
+.service-card a {
+  color: #B3A085;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.service-card a:hover {
+  color: #FFFFFF;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-card:nth-child(2) {
+    border-right: none;
+  }
+
+  .service-card:nth-child(1),
+  .service-card:nth-child(2) {
+    border-bottom: 1px solid #56565A;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+  .services {
+    padding: 60px 20px;
+  }
+
+  .services-heading h2 {
+    font-size: 29px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    border-right: none;
+    border-bottom: 1px solid #56565A;
+  }
+
+  .service-card:last-child {
+    border-bottom: none;
+  }
+
+}
+
+/* =================================
+   QUARRY ABOUT SECTION
+================================= */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  padding: 100px 7%;
+  background: #F4F3EF;
+  color: #242529;
+  align-items: center;
+}
+
+.about-image {
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-content .eyebrow {
+  color: #B3A085;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.about-content h2 {
+  font-size: 34px;
+  line-height: 1.3;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.about-description {
+  color: #56565A;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.about-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 15px 25px;
+  background: #242529;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: .3s ease;
+}
+
+.about-button:hover {
+  background: #B3A085;
+  color: #242529;
+}
+
+
+/* =================================
+   QUARRY CORE VALUES CARDS
+================================= */
+
+.about-values {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  border-top: 1px solid #DCDCDD;
+  padding-top: 40px;
+  margin-top: 20px;
+}
+
+.value-item {
+  position: relative;
+  background: #FFFFFF;
+  padding: 32px 28px;
+  min-height: 220px;
+  border: 1px solid #E5E3DF;
+  border-bottom: 3px solid #B3A085;
+  transition: transform .3s ease,
+              box-shadow .3s ease;
+}
+
+.value-item:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(36,37,41,.10);
+}
+
+.value-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.value-number {
+  color: #B3A085;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.value-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.value-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #B3A085;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.value-item h3 {
+  color: #242529;
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.value-item p {
+  color: #56565A;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+.value-label {
+  display: inline-block;
+  color: #B3A085;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+  .about-values {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .value-item {
+    min-height: auto;
+    padding: 28px 24px;
+  }
+
+  .value-top {
+    margin-bottom: 20px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .about {
+    grid-template-columns: 1fr;
+    padding: 65px 25px;
+    gap: 35px;
+  }
+
+  .about-image {
+    height: 300px;
+  }
+
+  .about-content h2 {
+    font-size: 27px;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+/* =================================
+   QUARRY PRODUCTS SECTION
+================================= */
+
+
+/* =================================
+   QUARRY PRODUCTS SECTION
+================================= */
+
+.products {
+  background: #F4F3EF;
+  padding: 100px 6%;
+  color: #242529;
+}
+
+.products-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.products-heading .eyebrow {
+  color: #B3A085;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.products-heading h2 {
+  font-size: 36px;
+  letter-spacing: 3px;
+  margin: 15px 0;
+}
+
+.products-heading p {
+  color: #56565A;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.product-card {
+  background: #FFFFFF;
+  overflow: hidden;
+  transition: .35s ease;
+  border-bottom: 3px solid #B3A085;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.product-image {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+  background: #DCDCDD;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.08);
+}
+
+.product-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #242529;
+  color: #B3A085;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.product-info {
+  padding: 25px 22px 30px;
+}
+
+.product-info h3 {
+  color: #242529;
+  font-size: 14px;
+  letter-spacing: 1px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.product-info p {
+  color: #56565A;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.product-info a {
+  color: #B3A085;
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.product-info a:hover {
+  color: #242529;
+}
+
+@media (max-width: 1100px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .products {
+    padding: 65px 20px;
+  }
+
+  .products-heading h2 {
+    font-size: 27px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-image {
+    height: 240px;
+  }
+}
+
+
+/* =================================
+   QUARRY PROJECTS SECTION
+================================= */
+
+.projects {
+  background: #242529;
+  color: #FFFFFF;
+  padding: 100px 6%;
+}
+
+.projects-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.projects-heading .eyebrow {
+  color: #B3A085;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.projects-heading h2 {
+  font-size: 36px;
+  letter-spacing: 3px;
+  margin: 15px 0;
+}
+
+.projects-heading p {
+  color: #DCDCDD;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  grid-template-rows: repeat(2, 250px);
+  gap: 18px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  background: #56565A;
+  border-radius: 5px;
+}
+
+.project-featured {
+  grid-row: span 2;
+}
+
+.project-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.06);
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  background: linear-gradient(
+    transparent,
+    rgba(0,0,0,.85)
+  );
+}
+
+.project-overlay span {
+  color: #B3A085;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.project-overlay h3 {
+  font-size: 19px;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.project-overlay p {
+  color: #DCDCDD;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.projects-footer {
+  max-width: 1250px;
+  margin: 45px auto 0;
+  padding-top: 25px;
+  border-top: 1px solid #56565A;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.projects-footer p {
+  color: #DCDCDD;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.projects-footer a {
+  color: #B3A085;
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.projects-footer a:hover {
+  color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 65px 20px;
+  }
+
+  .projects-heading h2 {
+    font-size: 27px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 280px);
+  }
+
+  .project-featured {
+    grid-row: auto;
+  }
+
+  .projects-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =================================
+   QUARRY EQUIPMENT SECTION
+================================= */
+
+.equipment {
+  background: #F4F3EF;
+  color: #242529;
+  padding: 100px 6%;
+}
+
+.equipment-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.equipment-heading .eyebrow {
+  color: #B3A085;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.equipment-heading h2 {
+  font-size: 36px;
+  letter-spacing: 4px;
+  margin: 15px 0;
+}
+
+.equipment-heading > p:last-child {
+  color: #56565A;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.equipment-card {
+  background: #FFFFFF;
+  overflow: hidden;
+  transition: .3s ease;
+}
+
+.equipment-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.equipment-image {
+  height: 240px;
+  overflow: hidden;
+  background: #DCDCDD;
+}
+
+.equipment-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.equipment-card:hover img {
+  transform: scale(1.06);
+}
+
+.equipment-info {
+  padding: 28px;
+  border-bottom: 3px solid #B3A085;
+}
+
+.equipment-info span {
+  color: #B3A085;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.equipment-info h3 {
+  color: #242529;
+  font-size: 19px;
+  letter-spacing: 1px;
+  margin: 14px 0;
+}
+
+.equipment-info p {
+  color: #56565A;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.equipment-bottom {
+  max-width: 1250px;
+  margin: 45px auto 0;
+  padding-top: 25px;
+  border-top: 1px solid #DCDCDD;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.equipment-bottom p {
+  color: #56565A;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.equipment-bottom a {
+  color: #B3A085;
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.equipment-bottom a:hover {
+  color: #242529;
+}
+
+@media (max-width: 900px) {
+  .equipment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .equipment {
+    padding: 65px 20px;
+  }
+
+  .equipment-heading h2 {
+    font-size: 28px;
+  }
+
+  .equipment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =================================
+   QUARRY CONTACT SECTION
+================================= */
+
+.contact {
+  background: #242529;
+  color: #FFFFFF;
+  padding: 100px 7%;
+}
+
+.contact-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.contact-heading .eyebrow {
+  color: #B3A085;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.contact-heading h2 {
+  font-size: 38px;
+  letter-spacing: 4px;
+  margin: 15px 0;
+}
+
+.contact-heading > p:last-child {
+  color: #DCDCDD;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 65px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.contact-info h3,
+.contact-form-container h3 {
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.contact-intro {
+  color: #DCDCDD;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 40px;
+}
+
+.contact-detail {
+  margin-bottom: 28px;
+}
+
+.contact-detail span {
+  color: #B3A085;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.contact-detail p {
+  color: #FFFFFF;
+  font-size: 14px;
+  margin-top: 9px;
+  line-height: 1.7;
+}
+
+.contact-form-container {
+  background: #FFFFFF;
+  color: #242529;
+  padding: 40px;
+  border-radius: 5px;
+}
+
+.contact-form-container h3 {
+  color: #242529;
+  margin-bottom: 30px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #56565A;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #DCDCDD;
+  background: #F4F3EF;
+  color: #242529;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #B3A085;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.contact-submit {
+  background: #242529;
+  color: #FFFFFF;
+  border: none;
+  padding: 17px 25px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.contact-submit:hover {
+  background: #B3A085;
+  color: #242529;
+}
+
+@media (max-width: 800px) {
+  .contact {
+    padding: 70px 25px;
+  }
+
+  .contact-heading h2 {
+    font-size: 29px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-form-container {
+    padding: 25px;
+  }
+}
+
+/* =================================
+   QUARRY FOOTER
+================================= */
+
+.footer {
+  background: #1B1C20;
+  color: #FFFFFF;
+  padding: 75px 7% 25px;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.2fr 1.3fr;
+  gap: 45px;
+  max-width: 1300px;
+  margin: auto;
+  padding-bottom: 60px;
+}
+
+.footer-brand img {
+  width: 170px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 25px;
+  object-fit: contain;
+}
+
+.footer-brand p {
+  color: #BFC0C2;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 280px;
+}
+
+.footer-links,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #B3A085;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-contact p {
+  color: #DCDCDD;
+  font-size: 12px;
+  text-decoration: none;
+  line-height: 1.8;
+  transition: .3s ease;
+}
+
+.footer-links a:hover {
+  color: #B3A085;
+}
+
+.footer-contact a {
+  color: #B3A085;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.footer-contact a:hover {
+  color: #FFFFFF;
+}
+
+.footer-bottom {
+  max-width: 1300px;
+  margin: auto;
+  padding-top: 25px;
+  border-top: 1px solid #56565A;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-bottom p {
+  color: #929397;
+  font-size: 10px;
+  letter-spacing: 1px;
+  line-height: 1.8;
+}
+
+.footer-bottom a {
+  color: #B3A085;
+  font-size: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.footer-bottom a:hover {
+  color: #FFFFFF;
+}
+
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .footer {
+    padding: 60px 25px 25px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
